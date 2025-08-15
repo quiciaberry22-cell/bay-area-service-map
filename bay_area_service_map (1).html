@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_163733fe54b56d81a06fd81767f8b568 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_163733fe54b56d81a06fd81767f8b568" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_163733fe54b56d81a06fd81767f8b568 = L.map(
+                "map_163733fe54b56d81a06fd81767f8b568",
+                {
+                    center: [37.7, -122.2],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f7b9baf5f797390cbafe8efaeeaa6ece = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var marker_78ed515b0586e087ae7f0cf328069f91 = L.marker(
+                [37.6688, -122.0808],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_5a8ab3cf06d8690745b25042f79fdd24 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_78ed515b0586e087ae7f0cf328069f91.setIcon(icon_5a8ab3cf06d8690745b25042f79fdd24);
+        
+    
+        var popup_9d1fbf3f3937f783de76c9d450aba583 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b983382b5ad696af60d64fab62fc10a4 = $(`<div id="html_b983382b5ad696af60d64fab62fc10a4" style="width: 100.0%; height: 100.0%;">Hayward - Min Order: $50</div>`)[0];
+            popup_9d1fbf3f3937f783de76c9d450aba583.setContent(html_b983382b5ad696af60d64fab62fc10a4);
+        
+
+        marker_78ed515b0586e087ae7f0cf328069f91.bindPopup(popup_9d1fbf3f3937f783de76c9d450aba583)
+        ;
+
+        
+    
+    
+            marker_78ed515b0586e087ae7f0cf328069f91.bindTooltip(
+                `<div>
+                     Hayward ($50)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_61ba25e2bdf8461eb131795ed2f9346e = L.marker(
+                [37.7249, -122.1561],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_8a3960f280f67e574a7c7e6018aae31f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_61ba25e2bdf8461eb131795ed2f9346e.setIcon(icon_8a3960f280f67e574a7c7e6018aae31f);
+        
+    
+        var popup_7c704441f553c04cf6df0d049944394e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c75af4d4db983e1ee45e7327e1638417 = $(`<div id="html_c75af4d4db983e1ee45e7327e1638417" style="width: 100.0%; height: 100.0%;">San Leandro - Min Order: $50</div>`)[0];
+            popup_7c704441f553c04cf6df0d049944394e.setContent(html_c75af4d4db983e1ee45e7327e1638417);
+        
+
+        marker_61ba25e2bdf8461eb131795ed2f9346e.bindPopup(popup_7c704441f553c04cf6df0d049944394e)
+        ;
+
+        
+    
+    
+            marker_61ba25e2bdf8461eb131795ed2f9346e.bindTooltip(
+                `<div>
+                     San Leandro ($50)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_70385537b79bdbc2dd4c4e957c7577cd = L.marker(
+                [37.681, -122.1247],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_148eff8d614ca8f7ab2eba9f768da128 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_70385537b79bdbc2dd4c4e957c7577cd.setIcon(icon_148eff8d614ca8f7ab2eba9f768da128);
+        
+    
+        var popup_18ec372c828c6535fab17ddc2ed2a559 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_33ef108cec64b8ecd84c031f2116c6d5 = $(`<div id="html_33ef108cec64b8ecd84c031f2116c6d5" style="width: 100.0%; height: 100.0%;">San Lorenzo - Min Order: $50</div>`)[0];
+            popup_18ec372c828c6535fab17ddc2ed2a559.setContent(html_33ef108cec64b8ecd84c031f2116c6d5);
+        
+
+        marker_70385537b79bdbc2dd4c4e957c7577cd.bindPopup(popup_18ec372c828c6535fab17ddc2ed2a559)
+        ;
+
+        
+    
+    
+            marker_70385537b79bdbc2dd4c4e957c7577cd.bindTooltip(
+                `<div>
+                     San Lorenzo ($50)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_01e51e4a3f5d6edbe4924295f89e25d5 = L.marker(
+                [37.8044, -122.2711],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_33226cdfb47049706224171812e8cbcf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_01e51e4a3f5d6edbe4924295f89e25d5.setIcon(icon_33226cdfb47049706224171812e8cbcf);
+        
+    
+        var popup_4ad2123e3fa9077c74831cdb9091f2f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8c1aaed9544b365c3069e61fe9abd399 = $(`<div id="html_8c1aaed9544b365c3069e61fe9abd399" style="width: 100.0%; height: 100.0%;">Oakland - Min Order: $50</div>`)[0];
+            popup_4ad2123e3fa9077c74831cdb9091f2f6.setContent(html_8c1aaed9544b365c3069e61fe9abd399);
+        
+
+        marker_01e51e4a3f5d6edbe4924295f89e25d5.bindPopup(popup_4ad2123e3fa9077c74831cdb9091f2f6)
+        ;
+
+        
+    
+    
+            marker_01e51e4a3f5d6edbe4924295f89e25d5.bindTooltip(
+                `<div>
+                     Oakland ($50)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f2a1bffa63e8e42a31415b9de9eec47f = L.marker(
+                [37.5297, -122.0402],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_cea8875454341e5d0be2c66250c56486 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_f2a1bffa63e8e42a31415b9de9eec47f.setIcon(icon_cea8875454341e5d0be2c66250c56486);
+        
+    
+        var popup_e8fdebe9f71f1080a610fb387dc6e9af = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0f32d37b26e7f67f3ffc848f254670a9 = $(`<div id="html_0f32d37b26e7f67f3ffc848f254670a9" style="width: 100.0%; height: 100.0%;">Newark - Min Order: $60</div>`)[0];
+            popup_e8fdebe9f71f1080a610fb387dc6e9af.setContent(html_0f32d37b26e7f67f3ffc848f254670a9);
+        
+
+        marker_f2a1bffa63e8e42a31415b9de9eec47f.bindPopup(popup_e8fdebe9f71f1080a610fb387dc6e9af)
+        ;
+
+        
+    
+    
+            marker_f2a1bffa63e8e42a31415b9de9eec47f.bindTooltip(
+                `<div>
+                     Newark ($60)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4f2d58c6802a5eeb809410c12b3259f6 = L.marker(
+                [37.5934, -122.0438],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_aea7c3d0b4d37314f294f11af679305e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_4f2d58c6802a5eeb809410c12b3259f6.setIcon(icon_aea7c3d0b4d37314f294f11af679305e);
+        
+    
+        var popup_a8c579613d46001726e68ed619de33a4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_69ef9fe641947f2e9be109298532c883 = $(`<div id="html_69ef9fe641947f2e9be109298532c883" style="width: 100.0%; height: 100.0%;">Union City - Min Order: $60</div>`)[0];
+            popup_a8c579613d46001726e68ed619de33a4.setContent(html_69ef9fe641947f2e9be109298532c883);
+        
+
+        marker_4f2d58c6802a5eeb809410c12b3259f6.bindPopup(popup_a8c579613d46001726e68ed619de33a4)
+        ;
+
+        
+    
+    
+            marker_4f2d58c6802a5eeb809410c12b3259f6.bindTooltip(
+                `<div>
+                     Union City ($60)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_765bc74bde36152a063bc981e013702c = L.marker(
+                [37.5483, -121.9886],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_e26c426471fdeaf327e6b46d1901e650 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_765bc74bde36152a063bc981e013702c.setIcon(icon_e26c426471fdeaf327e6b46d1901e650);
+        
+    
+        var popup_098bdd4908d89e8cd087ce673c4cf853 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2e06e089e6bf098b4711284bb0f1a0b4 = $(`<div id="html_2e06e089e6bf098b4711284bb0f1a0b4" style="width: 100.0%; height: 100.0%;">Fremont - Min Order: $60</div>`)[0];
+            popup_098bdd4908d89e8cd087ce673c4cf853.setContent(html_2e06e089e6bf098b4711284bb0f1a0b4);
+        
+
+        marker_765bc74bde36152a063bc981e013702c.bindPopup(popup_098bdd4908d89e8cd087ce673c4cf853)
+        ;
+
+        
+    
+    
+            marker_765bc74bde36152a063bc981e013702c.bindTooltip(
+                `<div>
+                     Fremont ($60)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6dfcedfb9071952a3ed047eea236e841 = L.marker(
+                [37.4323, -121.8996],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_a43a64ab821ad6e90f00fb53216e7d0e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_6dfcedfb9071952a3ed047eea236e841.setIcon(icon_a43a64ab821ad6e90f00fb53216e7d0e);
+        
+    
+        var popup_256aeb9ee077a8a171494cd89f8ab04a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_159a18f54dd0537c3efea98bc65354fc = $(`<div id="html_159a18f54dd0537c3efea98bc65354fc" style="width: 100.0%; height: 100.0%;">Milpitas - Min Order: $80</div>`)[0];
+            popup_256aeb9ee077a8a171494cd89f8ab04a.setContent(html_159a18f54dd0537c3efea98bc65354fc);
+        
+
+        marker_6dfcedfb9071952a3ed047eea236e841.bindPopup(popup_256aeb9ee077a8a171494cd89f8ab04a)
+        ;
+
+        
+    
+    
+            marker_6dfcedfb9071952a3ed047eea236e841.bindTooltip(
+                `<div>
+                     Milpitas ($80)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8087f0601b2c85927a0976c4606ec89d = L.marker(
+                [37.3382, -121.8863],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_52c3e5ea500b1abf2490656b64136a9e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_8087f0601b2c85927a0976c4606ec89d.setIcon(icon_52c3e5ea500b1abf2490656b64136a9e);
+        
+    
+        var popup_0ec372b0112e362d2938d68dc6c1d968 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b77869f90bb7890362582ed80828a211 = $(`<div id="html_b77869f90bb7890362582ed80828a211" style="width: 100.0%; height: 100.0%;">San Jose - Min Order: $100</div>`)[0];
+            popup_0ec372b0112e362d2938d68dc6c1d968.setContent(html_b77869f90bb7890362582ed80828a211);
+        
+
+        marker_8087f0601b2c85927a0976c4606ec89d.bindPopup(popup_0ec372b0112e362d2938d68dc6c1d968)
+        ;
+
+        
+    
+    
+            marker_8087f0601b2c85927a0976c4606ec89d.bindTooltip(
+                `<div>
+                     San Jose ($100)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5c6794e17fc651128c2bd7167d163d26 = L.marker(
+                [37.3688, -122.0363],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_019eb1226bec663f62e5a45330493d62 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_5c6794e17fc651128c2bd7167d163d26.setIcon(icon_019eb1226bec663f62e5a45330493d62);
+        
+    
+        var popup_a9694985bb9fc2c05d5e9df98b61fda2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_eac5d5cefbe4e4ce082980b2f81216e8 = $(`<div id="html_eac5d5cefbe4e4ce082980b2f81216e8" style="width: 100.0%; height: 100.0%;">Sunnyvale - Min Order: $150</div>`)[0];
+            popup_a9694985bb9fc2c05d5e9df98b61fda2.setContent(html_eac5d5cefbe4e4ce082980b2f81216e8);
+        
+
+        marker_5c6794e17fc651128c2bd7167d163d26.bindPopup(popup_a9694985bb9fc2c05d5e9df98b61fda2)
+        ;
+
+        
+    
+    
+            marker_5c6794e17fc651128c2bd7167d163d26.bindTooltip(
+                `<div>
+                     Sunnyvale ($150)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_803900ced5f507263cd43603e75fc144 = L.marker(
+                [37.3861, -122.0839],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_c753baee47582d5748ea8390cd128d47 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_803900ced5f507263cd43603e75fc144.setIcon(icon_c753baee47582d5748ea8390cd128d47);
+        
+    
+        var popup_4be2f90556333fe9e0da0c66e2f2dcac = L.popup({"maxWidth": "100%"});
+
+        
+            var html_987f0d967f570903461549fb5b0089f3 = $(`<div id="html_987f0d967f570903461549fb5b0089f3" style="width: 100.0%; height: 100.0%;">Mountain View - Min Order: $150</div>`)[0];
+            popup_4be2f90556333fe9e0da0c66e2f2dcac.setContent(html_987f0d967f570903461549fb5b0089f3);
+        
+
+        marker_803900ced5f507263cd43603e75fc144.bindPopup(popup_4be2f90556333fe9e0da0c66e2f2dcac)
+        ;
+
+        
+    
+    
+            marker_803900ced5f507263cd43603e75fc144.bindTooltip(
+                `<div>
+                     Mountain View ($150)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_24edc864d5e61676c9cdb8522f87aaf1 = L.marker(
+                [37.6624, -121.8747],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_dfeabf8c9bbaa0e8dfeaebd557022b4c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_24edc864d5e61676c9cdb8522f87aaf1.setIcon(icon_dfeabf8c9bbaa0e8dfeaebd557022b4c);
+        
+    
+        var popup_111522dd3a675e839da8c14b27534702 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fc8da3ad7a6767a7148eb990794ea744 = $(`<div id="html_fc8da3ad7a6767a7148eb990794ea744" style="width: 100.0%; height: 100.0%;">Pleasanton - Min Order: $60</div>`)[0];
+            popup_111522dd3a675e839da8c14b27534702.setContent(html_fc8da3ad7a6767a7148eb990794ea744);
+        
+
+        marker_24edc864d5e61676c9cdb8522f87aaf1.bindPopup(popup_111522dd3a675e839da8c14b27534702)
+        ;
+
+        
+    
+    
+            marker_24edc864d5e61676c9cdb8522f87aaf1.bindTooltip(
+                `<div>
+                     Pleasanton ($60)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_53368efcb7fef2a43ba137265462819b = L.marker(
+                [37.7022, -121.9358],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_808261128d8ae63fe7f28c386473ed12 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_53368efcb7fef2a43ba137265462819b.setIcon(icon_808261128d8ae63fe7f28c386473ed12);
+        
+    
+        var popup_55f63694cfae80ae2538f03b35f25f66 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c5fbc0d515d465445b37a7403eb4cc2b = $(`<div id="html_c5fbc0d515d465445b37a7403eb4cc2b" style="width: 100.0%; height: 100.0%;">Dublin - Min Order: $60</div>`)[0];
+            popup_55f63694cfae80ae2538f03b35f25f66.setContent(html_c5fbc0d515d465445b37a7403eb4cc2b);
+        
+
+        marker_53368efcb7fef2a43ba137265462819b.bindPopup(popup_55f63694cfae80ae2538f03b35f25f66)
+        ;
+
+        
+    
+    
+            marker_53368efcb7fef2a43ba137265462819b.bindTooltip(
+                `<div>
+                     Dublin ($60)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4e8e60a49da027ca4b79fcbceaa1748e = L.marker(
+                [37.6819, -121.768],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_586f2c1689b93fc237330973ff9bac07 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_4e8e60a49da027ca4b79fcbceaa1748e.setIcon(icon_586f2c1689b93fc237330973ff9bac07);
+        
+    
+        var popup_80f90d958618bff64af5436db939ea91 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f72727106c89c2a37cb212bfdaa16f9b = $(`<div id="html_f72727106c89c2a37cb212bfdaa16f9b" style="width: 100.0%; height: 100.0%;">Livermore - Min Order: $70</div>`)[0];
+            popup_80f90d958618bff64af5436db939ea91.setContent(html_f72727106c89c2a37cb212bfdaa16f9b);
+        
+
+        marker_4e8e60a49da027ca4b79fcbceaa1748e.bindPopup(popup_80f90d958618bff64af5436db939ea91)
+        ;
+
+        
+    
+    
+            marker_4e8e60a49da027ca4b79fcbceaa1748e.bindTooltip(
+                `<div>
+                     Livermore ($70)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_003f38052d503b5a3ae3695ae894bae3 = L.marker(
+                [37.9101, -122.0652],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_45db83d16dbd70d07d5dc910c8b22481 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_003f38052d503b5a3ae3695ae894bae3.setIcon(icon_45db83d16dbd70d07d5dc910c8b22481);
+        
+    
+        var popup_83530e64f5203b5c6db1fd9c5c6a1386 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_594ebd5141c78d480e10f16891db2e18 = $(`<div id="html_594ebd5141c78d480e10f16891db2e18" style="width: 100.0%; height: 100.0%;">Walnut Creek - Min Order: $70</div>`)[0];
+            popup_83530e64f5203b5c6db1fd9c5c6a1386.setContent(html_594ebd5141c78d480e10f16891db2e18);
+        
+
+        marker_003f38052d503b5a3ae3695ae894bae3.bindPopup(popup_83530e64f5203b5c6db1fd9c5c6a1386)
+        ;
+
+        
+    
+    
+            marker_003f38052d503b5a3ae3695ae894bae3.bindTooltip(
+                `<div>
+                     Walnut Creek ($70)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a42fc7d4b925a69961aa18a7953cf042 = L.marker(
+                [37.97798, -122.0311],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_d648576c48926d5e186d520e1195a03d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_a42fc7d4b925a69961aa18a7953cf042.setIcon(icon_d648576c48926d5e186d520e1195a03d);
+        
+    
+        var popup_3937b856ade0b64e8161e930df6d4d5b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d43503a10e775ac759957b861a91ca61 = $(`<div id="html_d43503a10e775ac759957b861a91ca61" style="width: 100.0%; height: 100.0%;">Concord - Min Order: $80</div>`)[0];
+            popup_3937b856ade0b64e8161e930df6d4d5b.setContent(html_d43503a10e775ac759957b861a91ca61);
+        
+
+        marker_a42fc7d4b925a69961aa18a7953cf042.bindPopup(popup_3937b856ade0b64e8161e930df6d4d5b)
+        ;
+
+        
+    
+    
+            marker_a42fc7d4b925a69961aa18a7953cf042.bindTooltip(
+                `<div>
+                     Concord ($80)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2970a9edac16cbdfb77160ea35816dc2 = L.marker(
+                [37.7652, -122.2416],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_47a01b16fd5555f6ee9c5eb85acc0eca = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_2970a9edac16cbdfb77160ea35816dc2.setIcon(icon_47a01b16fd5555f6ee9c5eb85acc0eca);
+        
+    
+        var popup_7e6bba461adf8ed0faa0134d95c233d6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cbb72085129bae85b2637dea7d544860 = $(`<div id="html_cbb72085129bae85b2637dea7d544860" style="width: 100.0%; height: 100.0%;">Alameda - Min Order: $50</div>`)[0];
+            popup_7e6bba461adf8ed0faa0134d95c233d6.setContent(html_cbb72085129bae85b2637dea7d544860);
+        
+
+        marker_2970a9edac16cbdfb77160ea35816dc2.bindPopup(popup_7e6bba461adf8ed0faa0134d95c233d6)
+        ;
+
+        
+    
+    
+            marker_2970a9edac16cbdfb77160ea35816dc2.bindTooltip(
+                `<div>
+                     Alameda ($50)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2890efb58cd6f24653a254df892c0310 = L.marker(
+                [37.5629, -122.3255],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_a038f16829e049edc6499ee20a6b8e84 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_2890efb58cd6f24653a254df892c0310.setIcon(icon_a038f16829e049edc6499ee20a6b8e84);
+        
+    
+        var popup_d7cd15c9d850d977474b7eda99208076 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4df510c03b4e8ad250b6e934edb756d7 = $(`<div id="html_4df510c03b4e8ad250b6e934edb756d7" style="width: 100.0%; height: 100.0%;">San Mateo - Min Order: $100 + $8 toll</div>`)[0];
+            popup_d7cd15c9d850d977474b7eda99208076.setContent(html_4df510c03b4e8ad250b6e934edb756d7);
+        
+
+        marker_2890efb58cd6f24653a254df892c0310.bindPopup(popup_d7cd15c9d850d977474b7eda99208076)
+        ;
+
+        
+    
+    
+            marker_2890efb58cd6f24653a254df892c0310.bindTooltip(
+                `<div>
+                     San Mateo ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5a54002213ba33d4507c0bdd299e8cbe = L.marker(
+                [37.5985, -122.3872],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_62c1cb106ef2af468e26aa4b48e6df37 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_5a54002213ba33d4507c0bdd299e8cbe.setIcon(icon_62c1cb106ef2af468e26aa4b48e6df37);
+        
+    
+        var popup_cc13516ae85cde6acc8d7bbf748b79d4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6355e0439dc4d5e84b2eb4af8ebaa0ce = $(`<div id="html_6355e0439dc4d5e84b2eb4af8ebaa0ce" style="width: 100.0%; height: 100.0%;">Millbrae - Min Order: $100 + $8 toll</div>`)[0];
+            popup_cc13516ae85cde6acc8d7bbf748b79d4.setContent(html_6355e0439dc4d5e84b2eb4af8ebaa0ce);
+        
+
+        marker_5a54002213ba33d4507c0bdd299e8cbe.bindPopup(popup_cc13516ae85cde6acc8d7bbf748b79d4)
+        ;
+
+        
+    
+    
+            marker_5a54002213ba33d4507c0bdd299e8cbe.bindTooltip(
+                `<div>
+                     Millbrae ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9a9d973d38420786b1cdb8a1d3ad4c35 = L.marker(
+                [37.5779, -122.3481],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_b26acd29614009443b8d360bb92cbbed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_9a9d973d38420786b1cdb8a1d3ad4c35.setIcon(icon_b26acd29614009443b8d360bb92cbbed);
+        
+    
+        var popup_7b9bf813f330074c2306a4a0e2e908f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_867eeab004ffaa953a2a7769b95f171c = $(`<div id="html_867eeab004ffaa953a2a7769b95f171c" style="width: 100.0%; height: 100.0%;">Burlingame - Min Order: $100 + $8 toll</div>`)[0];
+            popup_7b9bf813f330074c2306a4a0e2e908f6.setContent(html_867eeab004ffaa953a2a7769b95f171c);
+        
+
+        marker_9a9d973d38420786b1cdb8a1d3ad4c35.bindPopup(popup_7b9bf813f330074c2306a4a0e2e908f6)
+        ;
+
+        
+    
+    
+            marker_9a9d973d38420786b1cdb8a1d3ad4c35.bindTooltip(
+                `<div>
+                     Burlingame ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_05d3bbffb196989cd420942a1d17a80b = L.marker(
+                [37.5585, -122.2711],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_bc72059179abdd5c5a766e783bdee39f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_05d3bbffb196989cd420942a1d17a80b.setIcon(icon_bc72059179abdd5c5a766e783bdee39f);
+        
+    
+        var popup_60c794404981f32bf38dd68ea50c21b2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fcee908a35bb43638a80e668e33380d6 = $(`<div id="html_fcee908a35bb43638a80e668e33380d6" style="width: 100.0%; height: 100.0%;">Foster City - Min Order: $100 + $8 toll</div>`)[0];
+            popup_60c794404981f32bf38dd68ea50c21b2.setContent(html_fcee908a35bb43638a80e668e33380d6);
+        
+
+        marker_05d3bbffb196989cd420942a1d17a80b.bindPopup(popup_60c794404981f32bf38dd68ea50c21b2)
+        ;
+
+        
+    
+    
+            marker_05d3bbffb196989cd420942a1d17a80b.bindTooltip(
+                `<div>
+                     Foster City ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_404a74a2c0ef55164dac543a1cad119b = L.marker(
+                [37.4852, -122.2364],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_0d106fc3474acb61376bb611d16051c7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_404a74a2c0ef55164dac543a1cad119b.setIcon(icon_0d106fc3474acb61376bb611d16051c7);
+        
+    
+        var popup_6dd4126ab233f0ba2af37d2abbae36b4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d0c2111efd463572faf707b9440930da = $(`<div id="html_d0c2111efd463572faf707b9440930da" style="width: 100.0%; height: 100.0%;">Redwood City - Min Order: $100 + $8 toll</div>`)[0];
+            popup_6dd4126ab233f0ba2af37d2abbae36b4.setContent(html_d0c2111efd463572faf707b9440930da);
+        
+
+        marker_404a74a2c0ef55164dac543a1cad119b.bindPopup(popup_6dd4126ab233f0ba2af37d2abbae36b4)
+        ;
+
+        
+    
+    
+            marker_404a74a2c0ef55164dac543a1cad119b.bindTooltip(
+                `<div>
+                     Redwood City ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f95f5588b8b88cbdbba7e55c0688e1de = L.marker(
+                [37.5202, -122.2758],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_d047c820075ba90aef197b4d07665649 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_f95f5588b8b88cbdbba7e55c0688e1de.setIcon(icon_d047c820075ba90aef197b4d07665649);
+        
+    
+        var popup_dd00438351472a379a541bf764331750 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_00282029f4aacbacdf499cee58d452f7 = $(`<div id="html_00282029f4aacbacdf499cee58d452f7" style="width: 100.0%; height: 100.0%;">Belmont - Min Order: $100 + $8 toll</div>`)[0];
+            popup_dd00438351472a379a541bf764331750.setContent(html_00282029f4aacbacdf499cee58d452f7);
+        
+
+        marker_f95f5588b8b88cbdbba7e55c0688e1de.bindPopup(popup_dd00438351472a379a541bf764331750)
+        ;
+
+        
+    
+    
+            marker_f95f5588b8b88cbdbba7e55c0688e1de.bindTooltip(
+                `<div>
+                     Belmont ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_52ccd238053bfd145119e7d45de123a1 = L.marker(
+                [37.4419, -122.143],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_98906cfa2b65202cb520e2ae936e1add = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_52ccd238053bfd145119e7d45de123a1.setIcon(icon_98906cfa2b65202cb520e2ae936e1add);
+        
+    
+        var popup_51284f61da3e385a28410efc5da85d1c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f62b53454a90498b82cec3f28f1d82c0 = $(`<div id="html_f62b53454a90498b82cec3f28f1d82c0" style="width: 100.0%; height: 100.0%;">Palo Alto - Min Order: $100 + $8 toll</div>`)[0];
+            popup_51284f61da3e385a28410efc5da85d1c.setContent(html_f62b53454a90498b82cec3f28f1d82c0);
+        
+
+        marker_52ccd238053bfd145119e7d45de123a1.bindPopup(popup_51284f61da3e385a28410efc5da85d1c)
+        ;
+
+        
+    
+    
+            marker_52ccd238053bfd145119e7d45de123a1.bindTooltip(
+                `<div>
+                     Palo Alto ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0ce31fe1891553d4eaa5fd2f1d0c7b1f = L.marker(
+                [37.4688, -122.1411],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_6b59117bf5bb9c6e4604a6e6035ed13a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_0ce31fe1891553d4eaa5fd2f1d0c7b1f.setIcon(icon_6b59117bf5bb9c6e4604a6e6035ed13a);
+        
+    
+        var popup_7fe8bd1c5683a38dc70c4ffbbd1657bb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_06cb43d200cbb352a788367f1cfd065a = $(`<div id="html_06cb43d200cbb352a788367f1cfd065a" style="width: 100.0%; height: 100.0%;">East Palo Alto - Min Order: $100 + $8 toll</div>`)[0];
+            popup_7fe8bd1c5683a38dc70c4ffbbd1657bb.setContent(html_06cb43d200cbb352a788367f1cfd065a);
+        
+
+        marker_0ce31fe1891553d4eaa5fd2f1d0c7b1f.bindPopup(popup_7fe8bd1c5683a38dc70c4ffbbd1657bb)
+        ;
+
+        
+    
+    
+            marker_0ce31fe1891553d4eaa5fd2f1d0c7b1f.bindTooltip(
+                `<div>
+                     East Palo Alto ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a19842f9ce545647529dd71b0647ea79 = L.marker(
+                [37.4241, -122.1661],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_9171f7552923721263502a6b460c909c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_a19842f9ce545647529dd71b0647ea79.setIcon(icon_9171f7552923721263502a6b460c909c);
+        
+    
+        var popup_a612e4b14f226e7cc2c9555d598842c3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dbf73eb5ee32e73dc5fc3fbc49da829a = $(`<div id="html_dbf73eb5ee32e73dc5fc3fbc49da829a" style="width: 100.0%; height: 100.0%;">Stanford - Min Order: $100 + $8 toll</div>`)[0];
+            popup_a612e4b14f226e7cc2c9555d598842c3.setContent(html_dbf73eb5ee32e73dc5fc3fbc49da829a);
+        
+
+        marker_a19842f9ce545647529dd71b0647ea79.bindPopup(popup_a612e4b14f226e7cc2c9555d598842c3)
+        ;
+
+        
+    
+    
+            marker_a19842f9ce545647529dd71b0647ea79.bindTooltip(
+                `<div>
+                     Stanford ($100 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9d8cd028d0edada3be676532248479c7 = L.marker(
+                [37.7749, -122.4194],
+                {}
+            ).addTo(map_163733fe54b56d81a06fd81767f8b568);
+        
+    
+            var icon_600c8468b68618ed6c34e9e5645bdc17 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_9d8cd028d0edada3be676532248479c7.setIcon(icon_600c8468b68618ed6c34e9e5645bdc17);
+        
+    
+        var popup_f4d5c8c579328c37656cfa71e6f519d0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4e27cdb6715e86277b3acf460e3a1a2b = $(`<div id="html_4e27cdb6715e86277b3acf460e3a1a2b" style="width: 100.0%; height: 100.0%;">San Francisco - Min Order: $150 + $8 toll</div>`)[0];
+            popup_f4d5c8c579328c37656cfa71e6f519d0.setContent(html_4e27cdb6715e86277b3acf460e3a1a2b);
+        
+
+        marker_9d8cd028d0edada3be676532248479c7.bindPopup(popup_f4d5c8c579328c37656cfa71e6f519d0)
+        ;
+
+        
+    
+    
+            marker_9d8cd028d0edada3be676532248479c7.bindTooltip(
+                `<div>
+                     San Francisco ($150 + $8 toll)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
